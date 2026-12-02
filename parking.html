@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Roxana Santana Toledo’s portfolio: thoughtful interaction design, research and visual communication. Selected academic projects and the work behind them.">
+  <meta name="color-scheme" content="light dark">
+  <title>Find my Car — Roxana Santana Toledo</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="appearance.js" defer></script>
+</head>
+<body class="bg-paper text-ink font-sans antialiased">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="site-shell">
+    <header class="site-header flex items-center justify-between border-b border-line">
+      <a class="wordmark" href="index.html">Roxana Santana Toledo</a>
+      <nav aria-label="Main navigation" class="flex items-center gap-7 sm:gap-12">
+        <a class="nav-link" href="index.html#work">Work</a>
+        <a class="nav-link" href="about.html" >About</a>
+        <a class="nav-link" href="#contact">Say hello <span class="sr-only">by email or LinkedIn</span></a>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+
+      <article>
+        <header class="case-header">
+          <p class="eyebrow text-accent">Interaction design · Mobile UX</p>
+          <h1>Find my Car</h1>
+          <p class="case-deck">A simple parking flow that helps people save a location, remember the details and find their way back.</p>
+        </header>
+        <dl class="case-meta"><div><dt>My contribution</dt><dd>Section 3: interaction types and every low-fidelity prototype screen</dd></div><div><dt>Context</dt><dd>UX230 · Interaction Design I · Academic group project · Fall 2026</dd></div></dl>
+
+        <div class="case-body">
+          <h2>A familiar moment of uncertainty</h2>
+          <p>Returning to a parked car can mean retracing your steps or trying to remember a garage entrance. Our group explored how a mobile concept could keep the parking location and useful landmarks together.</p>
+          <h2>My part in the project</h2>
+          <p>I chose and explained the interaction types and designed all of the low-fidelity prototype screens for the group’s three concepts. This parking sequence is one of those concepts. Other group members developed the problem spaces, assumptions and claims, metaphors, and critical reflections.</p>
+        </div>
+        <figure class="case-media">
+          <img src="assets/interaction-parking.png" alt="Three original prototype screens: save a parking spot with a photo and notes, confirm the saved spot, and follow a walking route back." width="1600" height="946">
+          <figcaption>My original low-fidelity screens: save, confirm, return. The map, location and walking time are illustrative.</figcaption>
+        </figure>
+        <div class="case-body">
+          <h2>Three steps, one clear task</h2>
+          <ul><li><strong>Save:</strong> record the parking spot, with a photo and notes for extra context.</li><li><strong>Confirm:</strong> show that the location was saved before the user leaves.</li><li><strong>Return:</strong> show a walking route alongside the saved landmarks.</li></ul>
+          <h2>Why these interactions?</h2>
+          <p>“Save parking spot” and “Find my car” are examples of instructing: the user gives a direct command. Following the route supports exploring the physical environment. The saved screen provides feedback between the two.</p>
+          <h2>What I would test next</h2>
+          <p>I would test whether people understand how the location is saved and whether the photo and notes help them recognize the spot. I would also explore missing-location, offline, and garage floor or zone states.</p>
+          <p class="text-muted">This is an academic prototype, not a working navigation app. These are proposed next steps; no user-testing results are claimed.</p>
+        </div>
+
+        <p class="mt-12"><a class="text-link" href="index.html#work">Back to selected work</a></p>
+      </article>
+
+    </main>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Good things start with a conversation.</h2>
+      <div class="contact-links">
+        <a href="mailto:roxanasdes@gmail.com">roxanasdes@gmail.com</a>
+        <a href="https://www.linkedin.com/in/roxanasat/">LinkedIn</a>
+      </div>
+    </section>
+    <footer class="site-footer">
+      <p>© 2026 Roxana Santana Toledo</p>
+      <div class="appearance">
+        <label for="appearance">Appearance</label>
+        <select id="appearance"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

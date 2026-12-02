@@ -1,1 +1,96 @@
-Start here to replace this in AI
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Roxana Santana Toledo’s portfolio: thoughtful interaction design, research and visual communication. Selected academic projects and the work behind them.">
+  <meta name="color-scheme" content="light dark">
+  <title>Less noise. More meaning. — Roxana Santana Toledo</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="appearance.js" defer></script>
+</head>
+<body class="bg-paper text-ink font-sans antialiased">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="site-shell">
+    <header class="site-header flex items-center justify-between border-b border-line">
+      <a class="wordmark" href="index.html">Roxana Santana Toledo</a>
+      <nav aria-label="Main navigation" class="flex items-center gap-7 sm:gap-12">
+        <a class="nav-link" href="index.html#work">Work</a>
+        <a class="nav-link" href="about.html" >About</a>
+        <a class="nav-link" href="#contact">Say hello <span class="sr-only">by email or LinkedIn</span></a>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+
+      <!-- Semantic HTML + Tailwind utilities. Layout follows the Lab 7 Figma vision. -->
+      <section class="hero" aria-labelledby="intro-title">
+        <h1 id="intro-title">Less noise.<em class="font-editorial text-accent">More meaning.</em></h1>
+        <div class="hero-intro">
+          <p><strong>I’m Roxana,</strong> a UX design student turning complex ideas into clear, thoughtful experiences.</p>
+          <a class="selected-link" href="#work">Explore selected work</a>
+        </div>
+      </section>
+      <section id="work" aria-labelledby="work-title">
+        <div class="work-heading flex items-center justify-between gap-4">
+          <h2 id="work-title" class="eyebrow text-muted">Selected work</h2>
+          <span class="eyebrow text-muted">Academic projects</span>
+        </div>
+        <article>
+          <a class="feature-link" href="parking.html">
+            <div class="feature-art">
+              <div class="feature-copy">
+                <p class="eyebrow">01 / Find my Car</p>
+                <h3>Park once.<br>Find it easily.</h3>
+                <p class="support">Your parking spot, remembered.<br>Your way back, made simple.</p>
+              </div>
+              <div class="phone-pair">
+                <figure class="phone-figure">
+                  <div class="phone-crop phone-saved"><img src="assets/interaction-parking.png" alt="My parking prototype: saved location with parking photo and notes." width="1600" height="946" fetchpriority="high"></div>
+                  <figcaption>Parking details</figcaption>
+                </figure>
+                <figure class="phone-figure">
+                  <div class="phone-crop phone-walk"><img src="assets/interaction-parking.png" alt="My return screen: walking route, landmarks and a found-my-car action." width="1600" height="946"></div>
+                  <figcaption>Find your way back</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="feature-caption">
+              <div><h3 class="feature-title">Find my Car — Your way back.</h3><p>Mobile UX · Low-fidelity interaction design</p></div>
+              <p>Save a spot, keep a photo or notes,<br class="hidden sm:block"> and follow the walking route back.</p>
+              <span aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </article>
+        <a class="work-row" href="stylesync.html">
+          <span class="project-number" aria-hidden="true">02</span>
+          <h3>StyleSync — A little more you.</h3>
+          <span class="category">Research · Branding · Visual design</span>
+          <span class="row-icon" aria-hidden="true">↗</span>
+        </a>
+        <a class="work-row" href="clearpath.html">
+          <span class="project-number" aria-hidden="true">03</span>
+          <h3>Clearpath — Support, made clearer.</h3>
+          <span class="category">Research · Usability planning</span>
+          <span class="row-icon" aria-hidden="true">↗</span>
+        </a>
+      </section>
+
+    </main>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Good things start with a conversation.</h2>
+      <div class="contact-links">
+        <a href="mailto:roxanasdes@gmail.com">roxanasdes@gmail.com</a>
+        <a href="https://www.linkedin.com/in/roxanasat/">LinkedIn</a>
+      </div>
+    </section>
+    <footer class="site-footer">
+      <p>© 2026 Roxana Santana Toledo</p>
+      <div class="appearance">
+        <label for="appearance">Appearance</label>
+        <select id="appearance"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

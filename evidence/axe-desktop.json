@@ -1,0 +1,169 @@
+{
+  "engine": {
+    "name": "axe-core",
+    "version": "4.14.1"
+  },
+  "generated": "2026-12-02T18:04:25.678Z",
+  "results": [
+    {
+      "page": "index.html",
+      "theme": "light",
+      "url": "http://127.0.0.1:5500/index.html",
+      "violations": [],
+      "passes": 37,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:25.144Z",
+      "viewport": {
+        "width": 1060,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    },
+    {
+      "page": "index.html",
+      "theme": "dark",
+      "url": "http://127.0.0.1:5500/index.html",
+      "violations": [],
+      "passes": 37,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:25.182Z",
+      "viewport": {
+        "width": 1060,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    },
+    {
+      "page": "parking.html",
+      "theme": "light",
+      "url": "http://127.0.0.1:5500/parking.html",
+      "violations": [],
+      "passes": 40,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:25.313Z",
+      "viewport": {
+        "width": 1060,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    },
+    {
+      "page": "parking.html",
+      "theme": "dark",
+      "url": "http://127.0.0.1:5500/parking.html",
+      "violations": [],
+      "passes": 40,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:25.338Z",
+      "viewport": {
+        "width": 1060,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    },
+    {
+      "page": "stylesync.html",
+      "theme": "light",
+      "url": "http://127.0.0.1:5500/stylesync.html",
+      "violations": [],
+      "passes": 38,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:25.417Z",
+      "viewport": {
+        "width": 1060,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    },
+    {
+      "page": "stylesync.html",
+      "theme": "dark",
+      "url": "http://127.0.0.1:5500/stylesync.html",
+      "violations": [],
+      "passes": 38,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:25.443Z",
+      "viewport": {
+        "width": 1060,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    },
+    {
+      "page": "clearpath.html",
+      "theme": "light",
+      "url": "http://127.0.0.1:5500/clearpath.html",
+      "violations": [],
+      "passes": 38,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:25.537Z",
+      "viewport": {
+        "width": 1060,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    },
+    {
+      "page": "clearpath.html",
+      "theme": "dark",
+      "url": "http://127.0.0.1:5500/clearpath.html",
+      "violations": [],
+      "passes": 38,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:25.562Z",
+      "viewport": {
+        "width": 1060,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    },
+    {
+      "page": "about.html",
+      "theme": "light",
+      "url": "http://127.0.0.1:5500/about.html",
+      "violations": [],
+      "passes": 36,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:25.653Z",
+      "viewport": {
+        "width": 1060,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    },
+    {
+      "page": "about.html",
+      "theme": "dark",
+      "url": "http://127.0.0.1:5500/about.html",
+      "violations": [],
+      "passes": 36,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:25.677Z",
+      "viewport": {
+        "width": 1060,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    }
+  ]
+}

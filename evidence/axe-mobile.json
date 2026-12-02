@@ -1,0 +1,173 @@
+{
+  "engine": {
+    "name": "axe-core",
+    "version": "4.14.1"
+  },
+  "generated": "2026-12-02T18:04:45.811Z",
+  "results": [
+    {
+      "page": "index.html",
+      "theme": "light",
+      "url": "http://127.0.0.1:5500/index.html",
+      "violations": [],
+      "passes": 37,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:41.952Z",
+      "viewport": {
+        "width": 326,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    },
+    {
+      "page": "index.html",
+      "theme": "dark",
+      "url": "http://127.0.0.1:5500/index.html",
+      "violations": [],
+      "passes": 37,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:42.138Z",
+      "viewport": {
+        "width": 326,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    },
+    {
+      "page": "parking.html",
+      "theme": "light",
+      "url": "http://127.0.0.1:5500/parking.html",
+      "violations": [],
+      "passes": 40,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:42.738Z",
+      "viewport": {
+        "width": 326,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    },
+    {
+      "page": "parking.html",
+      "theme": "dark",
+      "url": "http://127.0.0.1:5500/parking.html",
+      "violations": [],
+      "passes": 40,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:43.103Z",
+      "viewport": {
+        "width": 326,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    },
+    {
+      "page": "stylesync.html",
+      "theme": "light",
+      "url": "http://127.0.0.1:5500/stylesync.html",
+      "violations": [],
+      "passes": 38,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:43.850Z",
+      "viewport": {
+        "width": 326,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    },
+    {
+      "page": "stylesync.html",
+      "theme": "dark",
+      "url": "http://127.0.0.1:5500/stylesync.html",
+      "violations": [],
+      "passes": 38,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:44.106Z",
+      "viewport": {
+        "width": 326,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    },
+    {
+      "page": "clearpath.html",
+      "theme": "light",
+      "url": "http://127.0.0.1:5500/clearpath.html",
+      "violations": [],
+      "passes": 38,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:44.597Z",
+      "viewport": {
+        "width": 326,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [
+        "assets/clearpath-prototype.png"
+      ],
+      "brokenFragments": []
+    },
+    {
+      "page": "clearpath.html",
+      "theme": "dark",
+      "url": "http://127.0.0.1:5500/clearpath.html",
+      "violations": [],
+      "passes": 38,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:44.680Z",
+      "viewport": {
+        "width": 326,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [
+        "assets/clearpath-prototype.png"
+      ],
+      "brokenFragments": []
+    },
+    {
+      "page": "about.html",
+      "theme": "light",
+      "url": "http://127.0.0.1:5500/about.html",
+      "violations": [],
+      "passes": 36,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:45.506Z",
+      "viewport": {
+        "width": 326,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    },
+    {
+      "page": "about.html",
+      "theme": "dark",
+      "url": "http://127.0.0.1:5500/about.html",
+      "violations": [],
+      "passes": 36,
+      "incomplete": [],
+      "timestamp": "2026-12-02T18:04:45.810Z",
+      "viewport": {
+        "width": 326,
+        "height": 900
+      },
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "brokenFragments": []
+    }
+  ]
+}
